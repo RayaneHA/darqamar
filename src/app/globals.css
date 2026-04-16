@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #0a0a0a;
+  --color-foreground: #e8e6e1;
+  --color-cyan: #00e5ff;
+  --color-amber: #d4a026;
+  --color-rose: #ff2d7b;
+  --color-cyan-dim: #00e5ff33;
+  --color-amber-dim: #d4a02633;
+  --color-rose-dim: #ff2d7b33;
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-raleway);
+}
+
+/* Custom cursor — hidden on touch, visible on pointer */
+@media (pointer: fine) {
+  * { cursor: none !important; }
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Static film grain — no animation, pure GPU composite layer */
+.film-grain {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  pointer-events: none;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 512px 512px;
+  will-change: auto;
+}
+
+/* Scroll indicator bob — pure CSS, GPU-composited */
+@keyframes bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+.scroll-bob {
+  animation: bob 2.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #0a0a0a; }
+::-webkit-scrollbar-thumb { background: #d4a026; border-radius: 2px; }
+
+/* Selection */
+::selection {
+  background: #ff2d7b44;
+  color: #fff;
+}
