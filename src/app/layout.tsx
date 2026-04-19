@@ -16,11 +16,11 @@ const raleway = Raleway({
 });
 
 export const metadata: Metadata = {
-  title: "DAR QAMAR — AI Cinema",
+  title: "QAMAR PICTURES — AI Cinema",
   description:
-    "Dar Qamar is an AI cinema production studio crafting cinematic experiences at the intersection of artificial intelligence and storytelling.",
+    "Qamar Pictures is an AI cinema production studio crafting cinematic experiences at the intersection of artificial intelligence and storytelling.",
   openGraph: {
-    title: "DAR QAMAR — AI Cinema",
+    title: "QAMAR PICTURES — AI Cinema",
     description:
       "AI cinema production studio crafting cinematic experiences.",
     type: "website",

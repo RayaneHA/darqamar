@@ -29,7 +29,7 @@ export default function Footer() {
     >
       <div className="footer-el mx-auto flex max-w-4xl flex-col items-center gap-10 opacity-0 transition-opacity duration-700">
         <h2 className="font-serif text-2xl tracking-[0.2em] text-foreground/40">
-          DAR QAMAR
+          QAMAR PICTURES
         </h2>
 
         <div className="flex items-center gap-8">
@@ -67,7 +67,7 @@ export default function Footer() {
         </div>
 
         <p className="text-[11px] tracking-wider text-foreground/20">
-          &copy; {new Date().getFullYear()} Dar Qamar. All rights reserved.
+          &copy; {new Date().getFullYear()} Qamar Pictures. All rights reserved.
         </p>
       </div>
 

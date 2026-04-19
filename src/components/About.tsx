@@ -35,7 +35,7 @@ export default function About() {
         </span>
 
         <p className="about-el text-lg leading-relaxed text-foreground/70 font-light sm:text-xl opacity-0 translate-y-4 transition-all duration-700 delay-200">
-          Dar Qamar is the vision of a filmmaker who believes that{" "}
+          Qamar Pictures is the vision of a filmmaker who believes that{" "}
           <span className="text-foreground/90">
             artificial intelligence is not replacing cinema
           </span>{" "}

@@ -45,7 +45,7 @@ const lines = [
   { text: "Every frame you watch was born in my mind first.", style: "italic" },
   null,
   {
-    text: "This is Dar Qamar. The house of the moon.",
+    text: "This is Qamar Pictures. The house of the moon.",
     style: "accent-cyan bold",
   },
   null,

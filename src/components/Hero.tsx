@@ -23,7 +23,7 @@ export default function Hero() {
 
           <h1 className="font-serif text-6xl tracking-[0.3em] text-foreground sm:text-8xl md:text-9xl">
             <span className="bg-gradient-to-b from-white via-foreground to-amber/60 bg-clip-text text-transparent">
-              DAR QAMAR
+              QAMAR PICTURES
             </span>
           </h1>
 
